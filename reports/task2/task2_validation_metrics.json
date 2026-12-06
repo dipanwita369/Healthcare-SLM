@@ -1,0 +1,62 @@
+{
+    "base": {
+        "english": {
+            "total_examples": 4,
+            "factual_consistency": {
+                "assessed": 4,
+                "correct": 2,
+                "incorrect": 2,
+                "percentage": 50.0
+            },
+            "omission": {
+                "assessed": 4,
+                "examples_with_omission": 0,
+                "omission_rate": 0.0
+            }
+        },
+        "bengali": {
+            "total_examples": 4,
+            "factual_consistency": {
+                "assessed": 4,
+                "correct": 2,
+                "incorrect": 2,
+                "percentage": 50.0
+            },
+            "omission": {
+                "assessed": 4,
+                "examples_with_omission": 1,
+                "omission_rate": 25.0
+            }
+        }
+    },
+    "trained": {
+        "english": {
+            "total_examples": 4,
+            "factual_consistency": {
+                "assessed": 4,
+                "correct": 4,
+                "incorrect": 0,
+                "percentage": 100.0
+            },
+            "omission": {
+                "assessed": 4,
+                "examples_with_omission": 1,
+                "omission_rate": 25.0
+            }
+        },
+        "bengali": {
+            "total_examples": 4,
+            "factual_consistency": {
+                "assessed": 2,
+                "correct": 0,
+                "incorrect": 2,
+                "percentage": 0.0
+            },
+            "omission": {
+                "assessed": 2,
+                "examples_with_omission": 2,
+                "omission_rate": 100.0
+            }
+        }
+    }
+}

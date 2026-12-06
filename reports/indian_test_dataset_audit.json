@@ -1,0 +1,29 @@
+{
+    "dataset": "Indian Clinical Abbreviation Test Set",
+    "version": "1.0",
+    "created_date": "2026-12-05",
+    "total_examples": 100,
+    "unique_ids": 100,
+    "unique_contexts": 100,
+    "missing_values": 0,
+    "abbreviation_distribution": {
+        "OD": 10,
+        "BD": 10,
+        "TDS": 10,
+        "QID": 10,
+        "HS": 10,
+        "SOS": 10,
+        "PRN": 10,
+        "AC": 10,
+        "PC": 10,
+        "PO": 10
+    },
+    "mandatory_abbreviations_present": true,
+    "clinical_review_status": "PENDING",
+    "limitations": [
+        "Examples are synthetic.",
+        "Structural validation does not establish clinical correctness.",
+        "Examples require independent clinical review.",
+        "Contextual diversity requires further improvement."
+    ]
+}

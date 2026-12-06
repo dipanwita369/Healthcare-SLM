@@ -1,0 +1,9 @@
+{
+  "baseline": "Most frequent expansion per abbreviation",
+  "test_records": 500681,
+  "correct_predictions": 171685,
+  "unseen_abbreviations": 0,
+  "coverage": 1.0,
+  "accuracy": 0.34290296616009,
+  "accuracy_on_covered_examples": 0.34290296616009
+}

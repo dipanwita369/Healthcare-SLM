@@ -1,0 +1,17 @@
+# Core environment
+transformers==5.24.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==4.8.5
+pandas==2.2.3
+numpy==2.4.6
+safetensors==0.8.0
+sentencepiece==0.2.3
+huggingface-hub==1.33.0
+tqdm==4.67.3
+
+# GPU training and 4-bit quantization
+bitsandbytes==0.50.2
+
+# PyTorch must be installed separately according to
+# the CUDA version and hardware.

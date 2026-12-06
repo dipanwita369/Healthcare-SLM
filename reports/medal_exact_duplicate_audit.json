@@ -1,0 +1,17 @@
+{
+    "train": {
+        "total_records": 4000293,
+        "exact_duplicate_records": 0,
+        "unique_examples": 4000293
+    },
+    "valid": {
+        "total_records": 499026,
+        "exact_duplicate_records": 0,
+        "unique_examples": 499026
+    },
+    "test": {
+        "total_records": 500681,
+        "exact_duplicate_records": 0,
+        "unique_examples": 500681
+    }
+}

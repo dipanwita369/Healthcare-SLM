@@ -1,0 +1,2 @@
+dataset,original_source,hosting_source,download_date,archive,archive_size_gb,licence_status,purpose,redistribution,citation
+MeDAL,National Library of Medicine / PubMed,McGill-NLP on Hugging Face / Zenodo,2026-12-05,pretrain_subset.zip,1.926,Unknown on Hugging Face; NLM terms apply,Clinical abbreviation disambiguation,Raw dataset will not be redistributed,"Wen, Lu and Reddy (2020), MeDAL"

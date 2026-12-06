@@ -1,0 +1,42 @@
+{
+  "readability_method": "Flesch Reading Ease and Flesch-Kincaid Grade Level for English only.",
+  "bengali_readability": "No English readability formula applied. Bengali requires human language review.",
+  "clinical_evaluation": "Factual consistency and omission scores depend on human annotations. Blank annotations are excluded.",
+  "results": [
+    {
+      "model": "base",
+      "language": "english",
+      "examples": 20,
+      "readability": {
+        "mean_flesch_reading_ease": 0.73,
+        "mean_flesch_kincaid_grade": 23.68
+      },
+      "factual_consistency_percent": 90.0,
+      "omission_rate_percent": 89.66
+    },
+    {
+      "model": "base",
+      "language": "bengali",
+      "examples": 20,
+      "readability": null,
+      "factual_consistency_percent": 35.0,
+      "omission_rate_percent": 82.76
+    },
+    {
+      "model": "trained",
+      "language": "english",
+      "examples": 20,
+      "readability": null,
+      "factual_consistency_percent": null,
+      "omission_rate_percent": null
+    },
+    {
+      "model": "trained",
+      "language": "bengali",
+      "examples": 20,
+      "readability": null,
+      "factual_consistency_percent": null,
+      "omission_rate_percent": null
+    }
+  ]
+}

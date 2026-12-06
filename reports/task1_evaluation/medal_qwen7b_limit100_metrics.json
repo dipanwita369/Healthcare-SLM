@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "examples": 100,
+  "strict_accuracy_percent": 31.0,
+  "normalized_accuracy_percent": 31.0,
+  "generation_time_seconds": 66.44,
+  "examples_per_second": 1.505,
+  "peak_allocated_gpu_memory_gb": 5.348,
+  "gpu": "Tesla T4",
+  "quantization": "4-bit NF4"
+}

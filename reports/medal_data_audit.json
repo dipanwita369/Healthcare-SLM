@@ -1,0 +1,32 @@
+{
+    "train": {
+        "records": 3000000,
+        "missing_values": {
+            "ABSTRACT_ID": 0,
+            "TEXT": 0,
+            "LOCATION": 0,
+            "LABEL": 0
+        },
+        "file_size_gb": 3.298
+    },
+    "valid": {
+        "records": 1000000,
+        "missing_values": {
+            "ABSTRACT_ID": 0,
+            "TEXT": 0,
+            "LOCATION": 0,
+            "LABEL": 0
+        },
+        "file_size_gb": 1.1
+    },
+    "test": {
+        "records": 1000000,
+        "missing_values": {
+            "ABSTRACT_ID": 0,
+            "TEXT": 0,
+            "LOCATION": 0,
+            "LABEL": 0
+        },
+        "file_size_gb": 1.099
+    }
+}

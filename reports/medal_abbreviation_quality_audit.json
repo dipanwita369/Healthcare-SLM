@@ -1,0 +1,2756 @@
+{
+    "train": {
+        "total_records": 4000293,
+        "distinct_abbreviations": 5798,
+        "distinct_labels": 22555,
+        "distinct_abbreviation_label_pairs": 22555,
+        "invalid_locations": 0,
+        "empty_labels": 0,
+        "top_30_abbreviations": [
+            [
+                "CS",
+                19146
+            ],
+            [
+                "CP",
+                16222
+            ],
+            [
+                "CA",
+                13696
+            ],
+            [
+                "SA",
+                13571
+            ],
+            [
+                "PE",
+                13549
+            ],
+            [
+                "PA",
+                12524
+            ],
+            [
+                "CR",
+                12336
+            ],
+            [
+                "CT",
+                12037
+            ],
+            [
+                "ST",
+                11692
+            ],
+            [
+                "PD",
+                11444
+            ],
+            [
+                "CE",
+                11181
+            ],
+            [
+                "CM",
+                10995
+            ],
+            [
+                "AP",
+                10837
+            ],
+            [
+                "PS",
+                10471
+            ],
+            [
+                "CC",
+                10179
+            ],
+            [
+                "AC",
+                9821
+            ],
+            [
+                "AR",
+                9583
+            ],
+            [
+                "PC",
+                9321
+            ],
+            [
+                "AA",
+                9299
+            ],
+            [
+                "EC",
+                9163
+            ],
+            [
+                "SP",
+                9093
+            ],
+            [
+                "PI",
+                9071
+            ],
+            [
+                "SC",
+                8981
+            ],
+            [
+                "IC",
+                8902
+            ],
+            [
+                "AS",
+                8862
+            ],
+            [
+                "SE",
+                8664
+            ],
+            [
+                "CD",
+                8655
+            ],
+            [
+                "SD",
+                8456
+            ],
+            [
+                "PR",
+                8449
+            ],
+            [
+                "MC",
+                8388
+            ]
+        ],
+        "top_30_labels": [
+            [
+                "electrochemotherapy",
+                386
+            ],
+            [
+                "vein grafts",
+                385
+            ],
+            [
+                "amino acid",
+                384
+            ],
+            [
+                "triamterene",
+                384
+            ],
+            [
+                "capsular polysaccharide",
+                384
+            ],
+            [
+                "occupational health and safety",
+                384
+            ],
+            [
+                "confocal fluorescence microscopy",
+                384
+            ],
+            [
+                "undernourished",
+                383
+            ],
+            [
+                "bisphenola",
+                383
+            ],
+            [
+                "conscious sedation",
+                383
+            ],
+            [
+                "germinal centres",
+                383
+            ],
+            [
+                "antisaccades",
+                383
+            ],
+            [
+                "androgen deprivation therapy",
+                383
+            ],
+            [
+                "american academy of pediatrics",
+                382
+            ],
+            [
+                "core body temperature",
+                382
+            ],
+            [
+                "soy protein isolate",
+                382
+            ],
+            [
+                "proliferative retinopathy",
+                382
+            ],
+            [
+                "swainsonine",
+                382
+            ],
+            [
+                "timeresolved",
+                382
+            ],
+            [
+                "orbitofrontal cortex",
+                382
+            ],
+            [
+                "cefmetazole",
+                381
+            ],
+            [
+                "blood serum",
+                381
+            ],
+            [
+                "ranitidine",
+                381
+            ],
+            [
+                "gastroepiploic artery",
+                381
+            ],
+            [
+                "costeffectiveness analysis",
+                381
+            ],
+            [
+                "primary myelofibrosis",
+                381
+            ],
+            [
+                "intenttotreat",
+                381
+            ],
+            [
+                "islet cell antibodies",
+                381
+            ],
+            [
+                "chronic progressive",
+                381
+            ],
+            [
+                "neuroleptic malignant syndrome",
+                380
+            ]
+        ],
+        "ambiguous_abbreviation_count": 5415,
+        "ambiguous_abbreviation_examples": {
+            "TAC": [
+                "teller acuity cards",
+                "total abdominal colectomy",
+                "transformationcompetent artificial chromosome",
+                "transverse aortic constriction"
+            ],
+            "HD": [
+                "enoylcoa hydratasehydroxyacylcoa dehydrogenase",
+                "haemodialysed",
+                "haemodialysis patients",
+                "hand dermatitis",
+                "hanganutziudeicher",
+                "healthy donors",
+                "heavy distillate",
+                "heavy drinkers",
+                "helperdependent",
+                "hemodialysed",
+                "hemodialyses",
+                "hemodialysis patients",
+                "hemodialysis treatment",
+                "hemodialyzed",
+                "hemodilution",
+                "high density",
+                "hip dysplasia",
+                "hodgkins",
+                "hodgkins lymphoma",
+                "homeodomain",
+                "homozygous deletion",
+                "hormonedependent",
+                "house dust",
+                "huntingtons",
+                "huntingtons disease",
+                "hypoxic depolarization",
+                "patients on chronic haemodialysis"
+            ],
+            "MSSA": [
+                "methicillinsensitive",
+                "methicillinsensitive s aureus",
+                "methicillinsensitive staphylococcus aureus",
+                "methicillinsusceptible",
+                "methicillinsusceptible s aureus",
+                "methicillinsusceptible staphylococcus aureus"
+            ],
+            "PTHrP": [
+                "parathyroid hormonerelated peptide",
+                "parathyroid hormonerelated protein"
+            ],
+            "LPO": [
+                "lipid peroxidase",
+                "lipoperoxidation",
+                "lobus parolfactorius",
+                "peroxide oxidation"
+            ],
+            "HGV": [
+                "hepatitis g",
+                "hepatitis g virus"
+            ],
+            "RND": [
+                "radical neck dissection",
+                "resistancenodulationcell division"
+            ],
+            "ASE": [
+                "accelerated solvent extraction",
+                "american society of echocardiography",
+                "amplified spontaneous emission"
+            ],
+            "HPB": [
+                "hydroxypyridylbutanone",
+                "portal blood"
+            ],
+            "WM": [
+                "waldenstroms macroglobulinaemia",
+                "water maze",
+                "western medicine",
+                "wheat middlings",
+                "white men",
+                "whole milk",
+                "working memory",
+                "wortmannin"
+            ],
+            "CA": [
+                "abnormalities",
+                "assay",
+                "caffeic acid",
+                "cancer",
+                "cancer antigen",
+                "candida albicans",
+                "capsid",
+                "carbonate apatite",
+                "cardiac arrest",
+                "catecholaminergic",
+                "catheter ablation",
+                "caucasian american",
+                "cellular automata",
+                "cellular automaton",
+                "cellulose acetate",
+                "cerebellar atrophy",
+                "cerebral atrophy",
+                "cerebral autoregulation",
+                "choanal atresia",
+                "cholate",
+                "cholic",
+                "chronological age",
+                "cluster analysis",
+                "cobblestone areas",
+                "cochlear aqueduct",
+                "coldacclimated",
+                "coldacclimated rats",
+                "communityacquired",
+                "condyloma acuminata",
+                "condyloma acuminatum",
+                "condylomata acuminata",
+                "congruence angle",
+                "conjoint analysis",
+                "constitutively active",
+                "contact angle",
+                "contrast arteriography",
+                "controlled atmosphere",
+                "conventional angiography",
+                "conventional arteriography",
+                "conversation analysis",
+                "cornu ammonis",
+                "corpora allata",
+                "corpora amylacea",
+                "corpus allatum",
+                "correspondence analysis",
+                "cortical area",
+                "cortisone acetate",
+                "cytosine arabinoside",
+                "highly polymorphic",
+                "plasma catecholamines",
+                "weeks of conceptional age"
+            ],
+            "HLP": [
+                "hyperlipoproteinaemia",
+                "hyperlipoproteinemias",
+                "type iii hyperlipoproteinemia"
+            ],
+            "RT": [
+                "radiation treatment",
+                "radiotherapy alone",
+                "reactive thrombocytosis",
+                "realtime",
+                "reciprocal translocations",
+                "reciprocating tachycardia",
+                "recurrent tonsillitis",
+                "relaxation training",
+                "resistance training",
+                "respiratory tract",
+                "response times",
+                "resting tension",
+                "reverse transcribed",
+                "room temperature",
+                "tumor"
+            ],
+            "anergy": [
+                "functional inactivation",
+                "unresponsiveness"
+            ],
+            "MCP": [
+                "mean circulatory pressure",
+                "medial coronoid process",
+                "methylclofenapate",
+                "microchannel plate",
+                "monocrotophos",
+                "multicatalytic protease",
+                "multicatalytic proteinase",
+                "multifocal choroiditis and panuveitis"
+            ],
+            "MA": [
+                "dmethamphetamine",
+                "macular amyloidosis",
+                "maleic anhydride",
+                "mandelic acid",
+                "maximal amplitude",
+                "maximum amplitude",
+                "mean acceleration",
+                "megestrol acetate",
+                "meglumine antimoniate",
+                "meningioangiomatosis",
+                "mental age",
+                "mental arithmetic",
+                "mesaconitine",
+                "metabolic acidosis",
+                "metastatic adenocarcinoma",
+                "methyl acrylate",
+                "methylamine",
+                "microagglutination",
+                "microbiological assay",
+                "microscopic agglutination",
+                "middleaged",
+                "migraine with aura",
+                "mitotic activity",
+                "mitotic apparatus",
+                "mitral annulus",
+                "monoamine",
+                "monoaminergic",
+                "motor activity",
+                "weeks menstrual age"
+            ],
+            "CR": [
+                "cajalretzius",
+                "calciumbinding protein calretinin",
+                "caloric restriction",
+                "calorie restriction",
+                "calorierestricted",
+                "capturerecapture",
+                "cardiac rehabilitation",
+                "cardiac rupture",
+                "cardiorespiratory",
+                "cariesresistant",
+                "centric relation",
+                "charge recombination",
+                "charles river",
+                "chronic rejection",
+                "circadian rhythm",
+                "cockroach",
+                "cognitive reserve",
+                "colonization resistance",
+                "complete",
+                "complete regression",
+                "complete remission rate",
+                "complete response rate",
+                "completely",
+                "composite resin",
+                "compression ratio",
+                "computed radiographic",
+                "computed radiography",
+                "concentrationresponse",
+                "conditioned reinforcement",
+                "conditioned reward",
+                "congo red",
+                "constant routine",
+                "contractile reserve",
+                "conventional radiology",
+                "coronary risk",
+                "cortical reaction",
+                "corticosteroidresistant",
+                "crossreactive",
+                "crownrump",
+                "cysteinerich",
+                "czech republic",
+                "reactivity",
+                "remodeling"
+            ],
+            "TIVA": [
+                "total intravenous anaesthesia",
+                "total intravenous anesthesia"
+            ],
+            "ST": [
+                "heat stable",
+                "heatstable toxin",
+                "pkc inhibitor staurosporine",
+                "saturation transfer",
+                "scala tympani",
+                "secondary thrombocytosis",
+                "seizure threshold",
+                "selftranscendence",
+                "seminiferous tubules",
+                "semitendinosus",
+                "septal thickness",
+                "sequence type",
+                "serum testosterone",
+                "shell thickness",
+                "shortterm",
+                "sialyltransferase",
+                "signal transduction",
+                "silent thyroiditis",
+                "sinus tachycardia",
+                "skin testing",
+                "small t antigen",
+                "solid tumors",
+                "spasmodic torticollis",
+                "standard therapy",
+                "standard treatment",
+                "stanozolol",
+                "starch",
+                "sterigmatocystin",
+                "strength training",
+                "stria terminalis",
+                "stsegment depression",
+                "stsegment elevation",
+                "styrene",
+                "sulfotransferase",
+                "supportive therapy",
+                "surgical tracheostomy",
+                "swine testicular",
+                "swine testis",
+                "syncytiotrophoblast",
+                "synovial tissues"
+            ],
+            "NH": [
+                "amide",
+                "neonatal hemochromatosis",
+                "neonatal hepatitis",
+                "neurohypophysis",
+                "nodular hyperplasia",
+                "norharman",
+                "normal host"
+            ],
+            "HOPS": [
+                "hiv outpatient study",
+                "hypophosphatasia"
+            ],
+            "LM": [
+                "lactose malabsorption",
+                "laryngeal mask",
+                "lean mass",
+                "left main",
+                "lentigo maligna",
+                "leptomeningeal metastases",
+                "leptomeningeal metastasis",
+                "levenbergmarquardt",
+                "light microscope",
+                "light microscopic",
+                "light microscopy",
+                "lipid microspheres",
+                "lipomannan",
+                "listeria monocytogenes",
+                "liver metastases",
+                "logical memory",
+                "longitudinal muscle",
+                "lymphatic mapping",
+                "pretectal nucleus lentiformis mesencephali",
+                "studied at the light"
+            ],
+            "TBM": [
+                "total body mass",
+                "trabecular bone mass",
+                "tracheobronchomalacia",
+                "tumorbearing mice"
+            ],
+            "ISRs": [
+                "injection site reactions",
+                "insulin secretion rates",
+                "intergenic spacer regions"
+            ],
+            "NP": [
+                "alcohol nonpreferring",
+                "antihydroxynitrophenylacetyl",
+                "hapten hydroxynitrophenylacetyl",
+                "hydroxynitrophenyl acetyl",
+                "hydroxynitrophenylacetyl",
+                "influenza virus nucleoprotein",
+                "metabolite norpropoxyphene",
+                "nasal polyposis",
+                "nasopharyngeal",
+                "nasopharynx",
+                "neck pressure",
+                "necrotizing pancreatitis",
+                "negative priming",
+                "neuritic plaque",
+                "neuropathic pain",
+                "neurophysin",
+                "neuropsychiatric",
+                "neuropsychological",
+                "normal plasma",
+                "normal pregnancy",
+                "normal pregnant",
+                "normal pregnant women",
+                "normal prostate",
+                "nosocomial pneumonia",
+                "noun phrase",
+                "nucleoproteins",
+                "nucleoside phosphorylase",
+                "nucleus pulposus",
+                "pnonylphenol"
+            ],
+            "DIP": [
+                "degradable intake protein",
+                "desquamative interstitial pneumonia",
+                "desquamative interstitial pneumonitis",
+                "digital image processing",
+                "distal interphalangeal",
+                "distal interphalangeal joint",
+                "drip infusion pyelography",
+                "druginduced parkinsonism"
+            ],
+            "PK": [
+                "k permeability",
+                "perilla ketone",
+                "plasma potassium",
+                "plasma potassium concentration",
+                "potassium permeability",
+                "proteinase k"
+            ],
+            "OPP": [
+                "ocular perfusion pressure",
+                "office of pesticide programs",
+                "ophenylphenol",
+                "organophosphate poisoning",
+                "orthophenylphenol",
+                "ovine progressive pneumonia"
+            ],
+            "Sm": [
+                "nucleus submedius",
+                "schistosoma mansoni",
+                "sparsomycin",
+                "streptococcus mutans"
+            ],
+            "Fab": [
+                "antibody fragments",
+                "antigenbinding"
+            ],
+            "NS": [
+                "nanospheres",
+                "naproxen sodium",
+                "nasal secretions",
+                "natural suppressor",
+                "neck suction",
+                "negative symptoms",
+                "neostriatum",
+                "nervous system",
+                "neurosecretory",
+                "nevus sebaceus",
+                "nigrostriatal",
+                "nodular sclerosing",
+                "nodular sclerosis",
+                "nonsignificant",
+                "noonan syndrome",
+                "normal salt",
+                "normal serum",
+                "normal skin",
+                "novelty seeking",
+                "nutritional status",
+                "nutritional support"
+            ],
+            "SP": [
+                "cd or cd singlepositive",
+                "cd singlepositive",
+                "plate",
+                "power",
+                "sclerosing peritonitis",
+                "secondary polycythemia",
+                "seminal plasma",
+                "senile plaque",
+                "septum",
+                "seropositive",
+                "side population",
+                "single positive",
+                "sleep paralysis",
+                "slow pathway",
+                "smooth pursuit",
+                "social phobia",
+                "sodium pentobarbital",
+                "solid phase",
+                "spasmolytic polypeptide",
+                "spleen",
+                "splenius",
+                "spontaneous pneumothorax",
+                "spore photoproduct",
+                "storage phosphor",
+                "stratum pyramidale",
+                "streptavidinperoxidase",
+                "subplate",
+                "sulfapyridine",
+                "sulphadoxinepyrimethamine",
+                "sulphapyridine",
+                "superficial peroneal",
+                "supine position",
+                "synthetic peptides",
+                "synthetic pyrethroid",
+                "systolic pressure"
+            ],
+            "CS": [
+                "calf serum",
+                "campaniform sensilla",
+                "carcinosarcoma",
+                "cardiac surgery",
+                "cardiogenic shock",
+                "carotid stenting",
+                "casein",
+                "cavernous sinus",
+                "celiac sprue",
+                "cell saver",
+                "central sulcus",
+                "cervical spondylosis",
+                "cervical stimulation",
+                "charge separation",
+                "chemical shift",
+                "chinese spring",
+                "cholesterol sulfate",
+                "chondroitin sulphate",
+                "chondrosarcoma",
+                "chorionic somatomammotropin",
+                "chromogenic substrate",
+                "chronic sinusitis",
+                "cigarette smoke",
+                "cigarette smoking",
+                "citrate synthetase",
+                "clinical score",
+                "clinical supervision",
+                "cold storage",
+                "cold stress",
+                "completed stroke",
+                "complex spike",
+                "compressive strength",
+                "conditioned",
+                "conditioning stimulation",
+                "conduction system",
+                "congenital syphilis",
+                "conscious sedation",
+                "conservative surgery",
+                "contact sensitivity",
+                "cordyceps sinensis",
+                "corn silage",
+                "corn starch",
+                "cornsoybean meal diet",
+                "coronary sinus",
+                "coronary stenosis",
+                "coronary stenting",
+                "corpus striatum",
+                "corpuscles of stannius",
+                "corticospinal",
+                "corticosteroidsensitive",
+                "cromolyn sodium",
+                "current smokers",
+                "hb constant spring",
+                "light",
+                "ochlorobenzylidene malononitrile",
+                "patients with cerebral stroke",
+                "patients with cushings syndrome",
+                "plasma corticosterone",
+                "plasmodium falciparum circumsporozoite",
+                "saccharin",
+                "sensitive",
+                "sequence",
+                "sites",
+                "steroids",
+                "strain"
+            ],
+            "4-HBA": [
+                "hydroxybenzoate",
+                "hydroxybenzoic acid"
+            ],
+            "CIMT": [
+                "carotid intimamedia thickness",
+                "constraintinduced movement therapy"
+            ],
+            "AMD": [
+                "acid maltase deficiency",
+                "acid mine drainage",
+                "agerelated macular disease",
+                "automated multiple development",
+                "dactinomycin"
+            ],
+            "HL-60": [
+                "human leukemia",
+                "human leukemic",
+                "human promyelocytic",
+                "human promyelocytic leukaemia",
+                "human promyelocytic leukemia",
+                "human promyelocytic leukemia cell line",
+                "human promyelocytic leukemic"
+            ],
+            "NDF": [
+                "neu differentiation factor",
+                "neutral detergent fiber"
+            ],
+            "DVR": [
+                "aortic and mitral valve replacement",
+                "descending vasa recta",
+                "distribution volume ratio",
+                "dorsal ventricular ridge",
+                "double valve replacement",
+                "valve replacements"
+            ],
+            "HS": [
+                "bedtime",
+                "haemorrhagic septicaemia",
+                "harmonic scalpel",
+                "headspace",
+                "healthy smokers",
+                "healthy subjects",
+                "heat stress",
+                "heat stroke",
+                "heatstable",
+                "hemorrhagic shock",
+                "hemorrhagic stroke",
+                "hemosorption",
+                "heparan sulphate",
+                "hepatosplenic",
+                "hereditary spherocytosis",
+                "heterogeneous stock",
+                "hidradenitis suppurativa",
+                "highsalt diet",
+                "highspin",
+                "hindlimb suspension",
+                "hopelessness scale",
+                "horizontal system",
+                "horse serum",
+                "hs",
+                "hunger sensation",
+                "hypertrophic scar",
+                "hyposensitization",
+                "hypothalamic stimulation"
+            ],
+            "LOD": [
+                "detection limits",
+                "laparoscopic ovarian drilling",
+                "logarithm of odds"
+            ],
+            "FD": [
+                "familial dysautonomia",
+                "familial dysbetalipoproteinemia",
+                "fascia dentata",
+                "fetal distress",
+                "fiber density",
+                "fibre density",
+                "fibrous dysplasia",
+                "field desorption",
+                "finite difference",
+                "fixation disparity",
+                "flavor dilution",
+                "food deprivation",
+                "freezedried",
+                "freezedrying",
+                "friedreichs disease",
+                "functional dyspepsia"
+            ],
+            "PMs": [
+                "plasma membranes",
+                "poor metabolisers",
+                "poor metabolizers"
+            ],
+            "VB": [
+                "ventrobasal",
+                "ventrobasal complex",
+                "ventrobasal nucleus of the thalamus",
+                "ventrobasal thalamus",
+                "vertebral body",
+                "vertebrobasilar",
+                "virtual bronchoscopy"
+            ],
+            "LG": [
+                "granules",
+                "lacrimal gland",
+                "lateral gastric",
+                "lateral gastrocnemius",
+                "lateral giant",
+                "linkage group",
+                "loop gain"
+            ],
+            "RI": [
+                "radioisotope",
+                "radionuclide imaging",
+                "recombinant inbred",
+                "recurrent inhibition",
+                "regular insulin",
+                "relapse incidence",
+                "renal impairment",
+                "renal insufficiency",
+                "reperfusion injury",
+                "replicative intermediate",
+                "resistance indexes",
+                "respiratory insufficiency",
+                "retroactive interference",
+                "ribonuclease inhibitor",
+                "ribonuclease inhibitor protein",
+                "type i campdependent protein kinase",
+                "type i regulatory",
+                "type i regulatory subunit"
+            ],
+            "AVD": [
+                "aortic valve disease",
+                "apoptotic volume decrease",
+                "atrioventricular delay",
+                "vascular disease"
+            ],
+            "CGs": [
+                "caregivers",
+                "cortical granules"
+            ],
+            "AMC": [
+                "academic medical center",
+                "agematched controls",
+                "amoeboid microglial cells",
+                "anteromedial cortex",
+                "arthrogryposis multiplex congenita",
+                "medical centre"
+            ],
+            "DM": [
+                "defined medium",
+                "deltamethrin",
+                "dermorphin",
+                "descemets membrane",
+                "desmoplastic melanoma",
+                "diabetic group",
+                "differentiation medium",
+                "disease management",
+                "dorsal medulla",
+                "dorsomedial medulla",
+                "doublemuscled",
+                "dry mass",
+                "dry matter",
+                "dura mater",
+                "dystrophia myotonica",
+                "hladm",
+                "patients with dermatomyositis",
+                "patients with diabetes mellitus"
+            ]
+        }
+    },
+    "valid": {
+        "total_records": 499026,
+        "distinct_abbreviations": 5770,
+        "distinct_labels": 21942,
+        "distinct_abbreviation_label_pairs": 21942,
+        "invalid_locations": 0,
+        "empty_labels": 0,
+        "top_30_abbreviations": [
+            [
+                "CS",
+                2320
+            ],
+            [
+                "CP",
+                1995
+            ],
+            [
+                "CA",
+                1766
+            ],
+            [
+                "PE",
+                1706
+            ],
+            [
+                "SA",
+                1675
+            ],
+            [
+                "CR",
+                1547
+            ],
+            [
+                "PA",
+                1542
+            ],
+            [
+                "PD",
+                1516
+            ],
+            [
+                "CT",
+                1456
+            ],
+            [
+                "CE",
+                1418
+            ],
+            [
+                "ST",
+                1409
+            ],
+            [
+                "CM",
+                1375
+            ],
+            [
+                "AP",
+                1360
+            ],
+            [
+                "PS",
+                1270
+            ],
+            [
+                "AC",
+                1199
+            ],
+            [
+                "AA",
+                1176
+            ],
+            [
+                "AR",
+                1175
+            ],
+            [
+                "CC",
+                1163
+            ],
+            [
+                "EC",
+                1139
+            ],
+            [
+                "IC",
+                1134
+            ],
+            [
+                "AS",
+                1130
+            ],
+            [
+                "SP",
+                1129
+            ],
+            [
+                "PI",
+                1124
+            ],
+            [
+                "SE",
+                1116
+            ],
+            [
+                "PC",
+                1114
+            ],
+            [
+                "CD",
+                1104
+            ],
+            [
+                "SC",
+                1083
+            ],
+            [
+                "LA",
+                1062
+            ],
+            [
+                "SD",
+                1057
+            ],
+            [
+                "MS",
+                1053
+            ]
+        ],
+        "top_30_labels": [
+            [
+                "nuclear bodies",
+                75
+            ],
+            [
+                "inactive renin",
+                73
+            ],
+            [
+                "functional systems",
+                73
+            ],
+            [
+                "climbing fibers",
+                73
+            ],
+            [
+                "african swine fever",
+                70
+            ],
+            [
+                "intercellular communication",
+                69
+            ],
+            [
+                "coronary artery calcification",
+                68
+            ],
+            [
+                "pisum sativum",
+                68
+            ],
+            [
+                "vitro maturation",
+                67
+            ],
+            [
+                "alphaantichymotrypsin",
+                67
+            ],
+            [
+                "watchful waiting",
+                66
+            ],
+            [
+                "ventricular tachyarrhythmias",
+                66
+            ],
+            [
+                "phenylacetate",
+                66
+            ],
+            [
+                "protein gene product",
+                66
+            ],
+            [
+                "scanning transmission electron microscopy",
+                66
+            ],
+            [
+                "energy restriction",
+                65
+            ],
+            [
+                "helical computed tomography",
+                65
+            ],
+            [
+                "gum arabic",
+                65
+            ],
+            [
+                "motion sickness",
+                65
+            ],
+            [
+                "aminoglutethimide",
+                64
+            ],
+            [
+                "meckels diverticulum",
+                64
+            ],
+            [
+                "freunds complete adjuvant",
+                63
+            ],
+            [
+                "mechanosensitive",
+                63
+            ],
+            [
+                "catalytic rate",
+                63
+            ],
+            [
+                "cardiovascular magnetic resonance",
+                63
+            ],
+            [
+                "protein i",
+                63
+            ],
+            [
+                "spontaneous alternation",
+                63
+            ],
+            [
+                "idiopathic thrombocytopenic purpura",
+                63
+            ],
+            [
+                "nitrocellulose membrane",
+                63
+            ],
+            [
+                "sexual dysfunction",
+                63
+            ]
+        ],
+        "ambiguous_abbreviation_count": 5238,
+        "ambiguous_abbreviation_examples": {
+            "SHS": [
+                "secondhand smoke",
+                "sliding hip screw",
+                "strong heart study",
+                "swollen head syndrome"
+            ],
+            "TCP": [
+                "inhibitor tranylcypromine",
+                "piperidine",
+                "thienylcyclohexylpiperidine",
+                "toxin coregulated pilus",
+                "toxincoregulated pili",
+                "transcutaneous cardiac pacing",
+                "tricalcium phosphate",
+                "tricalciumphosphate",
+                "trichloropyridinol",
+                "tropical calcific pancreatitis"
+            ],
+            "LP": [
+                "insulin lispro",
+                "late proximal",
+                "latency period",
+                "latent period",
+                "lateral posterior",
+                "lateral posterior nucleus",
+                "lateral prostate",
+                "lateral pyloric",
+                "leg press",
+                "legionella pneumonia",
+                "leukapheresis",
+                "leukocytic pyrogen",
+                "lichen planus",
+                "light peak",
+                "linear prediction",
+                "linear programming",
+                "link protein",
+                "long photoperiod",
+                "low passage",
+                "low protein diet",
+                "lowpressure",
+                "lumboperitoneal",
+                "luteal phase",
+                "lymphocyte predominance",
+                "lymphocyte predominant",
+                "lymphocyte proliferation",
+                "lymphocyte proliferative",
+                "lymphocytic predominance",
+                "nucleus lateralis posterior",
+                "serum lipoprotein"
+            ],
+            "DBA": [
+                "bonding agents",
+                "diamondblackfan anaemia",
+                "diamondblackfan anemia",
+                "dibutylamine",
+                "dolichos biflorus",
+                "dolichos biflorus agglutinin",
+                "dolichos biflorus lectin"
+            ],
+            "FH": [
+                "factor h",
+                "familial hypercholesterolaemia",
+                "familial hypercholesterolaemic",
+                "familial hypercholesterolemic",
+                "favorable histology",
+                "fibrous histiocytoma",
+                "ficollhypaque",
+                "final height",
+                "follicular hyperplasia",
+                "formin homology",
+                "frankfort horizontal",
+                "fulminant hepatitis",
+                "fumarate hydratase",
+                "recovery ratio"
+            ],
+            "OM": [
+                "occupational medicine",
+                "olfactory mucosa",
+                "oncomodulin",
+                "oncostatin m",
+                "operative mortality",
+                "optical microscopy",
+                "oral mucosa",
+                "oral mucositis",
+                "osbornemendel",
+                "osteomalacia",
+                "osteomyelitis",
+                "otitis media",
+                "outer medulla",
+                "ovulation method"
+            ],
+            "mo": [
+                "ab initio molecular orbital",
+                "molybdenum",
+                "monocyte",
+                "monocytesmacrophages",
+                "monoolein",
+                "morbid obesity",
+                "morbidly obese",
+                "mottled",
+                "sodium molybdate"
+            ],
+            "ROA": [
+                "radiographic osteoarthritis",
+                "raman optical activity",
+                "regurgitant orifice area"
+            ],
+            "CWD": [
+                "canal wall down",
+                "chronic wasting disease",
+                "continuous wave doppler"
+            ],
+            "CR": [
+                "cajalretzius",
+                "calciumbinding protein calretinin",
+                "caloric restriction",
+                "calorie restriction",
+                "calorierestricted",
+                "capturerecapture",
+                "cardiac rehabilitation",
+                "cardiac rupture",
+                "cardiorespiratory",
+                "cariesresistant",
+                "centric relation",
+                "charge recombination",
+                "charles river",
+                "chronic rejection",
+                "circadian rhythm",
+                "cockroach",
+                "cognitive reserve",
+                "colonization resistance",
+                "complete",
+                "complete regression",
+                "complete remission rate",
+                "complete response rate",
+                "completely",
+                "composite resin",
+                "compression ratio",
+                "computed radiographic",
+                "computed radiography",
+                "concentrationresponse",
+                "conditioned reinforcement",
+                "conditioned reward",
+                "congo red",
+                "constant routine",
+                "contractile reserve",
+                "conventional radiology",
+                "coronary risk",
+                "cortical reaction",
+                "corticosteroidresistant",
+                "crossreactive",
+                "crownrump",
+                "cysteinerich",
+                "czech republic",
+                "reactivity",
+                "remodeling"
+            ],
+            "CREB": [
+                "camp response element binding protein",
+                "element binding",
+                "response elementbinding"
+            ],
+            "EOS": [
+                "endogenous opioid system",
+                "equation of state",
+                "ethanolamineosulphate"
+            ],
+            "ESP": [
+                "electrostatic potential",
+                "electrostatic precipitator",
+                "endsystolic pressure",
+                "extrasensory perception"
+            ],
+            "MSWI": [
+                "municipal solid waste incineration",
+                "municipal solid waste incinerator"
+            ],
+            "PCP": [
+                "hphencyclidine",
+                "pentachlorophenol",
+                "peptidyl carrier protein",
+                "phencyclidine",
+                "phencyclidine hydrochloride",
+                "phenolchloroformpetroleum ether",
+                "planar cell polarity",
+                "pneumococcal capsular polysaccharide",
+                "pneumocystis carinii pneumonia",
+                "pneumocystis carinii pneumonitis",
+                "primary care provider",
+                "procollagen cproteinase"
+            ],
+            "AMPA": [
+                "acid hydrobromide",
+                "alphaaminohydroxymethylisoxazole",
+                "alphaaminohydroxymethylisoxazole propionic acid",
+                "alphaaminohydroxymethylisoxazolepropionate",
+                "alphaaminohydroxymethylisoxazoleproprionate",
+                "aminohydroxymethylisoxazolepropionate",
+                "lalphaaminohydroxymethylisoxazolepropionate"
+            ],
+            "Pa": [
+                "acidic protein",
+                "childrens hospital of philadelphia",
+                "childrens hospital of pittsburgh",
+                "paranoia",
+                "pregnancyassociated",
+                "university of pittsburgh"
+            ],
+            "DP": [
+                "degree of polymerisation",
+                "delayed puberty",
+                "delusional parasitosis",
+                "dermal papilla",
+                "desmoplakin",
+                "directed percolation",
+                "directional preponderance",
+                "disopyramide",
+                "disopyramide phosphate",
+                "distal pancreatectomy",
+                "distortion product",
+                "dorsal prostate",
+                "double positive",
+                "double potential",
+                "double product",
+                "dynamic programming",
+                "pattern"
+            ],
+            "ATT": [
+                "anterior tibial translation",
+                "antitubercular treatment",
+                "antituberculous therapy",
+                "tolerance test"
+            ],
+            "5-HIAA": [
+                "hydroxyindole acetic acid",
+                "hydroxyindoleacetic"
+            ],
+            "Neuro-2a": [
+                "neuroblastoma cell line",
+                "neuroblastoma cells"
+            ],
+            "PD": [
+                "after pancreaticoduodenectomy",
+                "after pancreatoduodenectomy",
+                "along the proximodistal",
+                "cell membrane potential",
+                "coronary artery",
+                "disease of bone",
+                "disease progression",
+                "paired domain",
+                "pancreas divisum",
+                "pancreatic duct",
+                "panic disorder",
+                "parkinsonian",
+                "parkinsonism",
+                "pars distalis",
+                "perfusion defect",
+                "peripheral dose",
+                "peritoneal dialysate",
+                "peritoneal dialysis",
+                "peritoneal drainage",
+                "persistent diarrhea",
+                "persistent diarrhoea",
+                "pharmacokinetic pkpharmacodynamic",
+                "phosphate depletion",
+                "plasma desorption",
+                "plasmodesmata",
+                "platelet deposition",
+                "pneumatic dilatation",
+                "pneumatic dilation",
+                "postural drainage",
+                "potential difference across the cell membrane",
+                "power density",
+                "power doppler",
+                "preferred direction",
+                "prisoners dilemma",
+                "probing pocket depth",
+                "progressed",
+                "prolidase deficiency",
+                "protein degradation",
+                "protein deposition",
+                "proton density",
+                "proximaldistal",
+                "pseudodeficiency",
+                "pulsed doppler",
+                "pupillary diameter",
+                "pyloric dilator"
+            ],
+            "CBD": [
+                "carotid body denervation",
+                "carotid bodydenervated",
+                "chronic beryllium disease",
+                "common bile duct",
+                "communitybased distribution",
+                "congenital biliary dilatation"
+            ],
+            "SIN": [
+                "salpingitis isthmica nodosa",
+                "selfinactivating",
+                "septation initiation network"
+            ],
+            "LVF": [
+                "left ventricular failure",
+                "left visual field",
+                "presented in either the left"
+            ],
+            "Rh": [
+                "antid",
+                "rhesus",
+                "rhodamine"
+            ],
+            "GSH": [
+                "glucocorticoidsuppressible hyperaldosteronism",
+                "glutathione content",
+                "glutathione levels",
+                "gluthathione",
+                "reduced form",
+                "reduced glutathion",
+                "reducedglutathione"
+            ],
+            "MBC": [
+                "carbendazim",
+                "maximal binding capacity",
+                "maximum binding capacity",
+                "metastatic breast cancer"
+            ],
+            "PABA": [
+                "paminobenzoate",
+                "paminobenzoic acid",
+                "paraaminobenzoic acid"
+            ],
+            "PT": [
+                "pars tuberalis",
+                "patellar tendon",
+                "peak torque",
+                "percutaneous tracheostomy",
+                "perinuclear theca",
+                "permeability transition",
+                "permissive temperature",
+                "pertussis toxoid",
+                "photothermal",
+                "physical therapy",
+                "physical training",
+                "physiotherapy",
+                "picrotoxin",
+                "planum temporale",
+                "posterior tibial",
+                "posttreatment",
+                "pretectum",
+                "preterm",
+                "primary thrombocythaemia",
+                "primary thrombocythemia",
+                "primary tumour",
+                "proficiency testing",
+                "proton transfer",
+                "proximal",
+                "ptaquiloside",
+                "pulmonary trunk",
+                "pyramidal tract",
+                "tumors"
+            ],
+            "EDC": [
+                "compounds",
+                "date of confinement",
+                "endocrine disrupting chemicals",
+                "epidermal differentiation complex",
+                "ethanolderived calories",
+                "ethyldimethylaminopropyl carbodiimide hydrochloride",
+                "ethyldimethylaminopropylcarbodiimide",
+                "ethyldimethylaminopropylcarbodiimide hydrochloride",
+                "ethylene dichloride",
+                "extensor digitorum communis",
+                "ndimethylaminopropylnethylcarbodiimide"
+            ],
+            "PA": [
+                "abscess",
+                "agreement",
+                "paleostriatum augmentatum",
+                "panic attacks",
+                "particle agglutination",
+                "particle agglutination test",
+                "passive avoidance",
+                "pennsylvania",
+                "perceptual asymmetry",
+                "performance assessment",
+                "perinatal asphyxia",
+                "permeabilitysurface area product",
+                "pernicious anaemia",
+                "pernicious anemia",
+                "phenylacetate",
+                "phonological awareness",
+                "phosphatidate",
+                "photoacoustic",
+                "phthalic anhydride",
+                "physician assistant",
+                "pilocytic astrocytoma",
+                "plaque area",
+                "plasminogen activation",
+                "polyacrylate",
+                "polyamide",
+                "positive affect",
+                "positive affectivity",
+                "postabsorptive",
+                "posterioranterior",
+                "preinfarction angina",
+                "premature adrenarche",
+                "primary angioplasty",
+                "proanthocyanidin",
+                "procainamide",
+                "progressive aphasia",
+                "propionic acidaemia",
+                "propionic acidemia",
+                "proton affinity",
+                "pseudoaneurysm",
+                "pseudomonas aeruginosa",
+                "psoriatic arthropathy",
+                "pullulan acetate",
+                "pulmonary angiography",
+                "pulmonary atresia",
+                "pulse amplitude",
+                "pyloric atresia",
+                "pyrophosphate arthropathy",
+                "solitary parathyroid adenoma"
+            ],
+            "HR": [
+                "hairless gene",
+                "heart",
+                "heparinreleasable",
+                "hepatic resection",
+                "heptad repeat",
+                "histamine release",
+                "homologous recombination",
+                "hormone receptor",
+                "hybrid resistance",
+                "hypersensitive reaction",
+                "hypersensitive response"
+            ],
+            "SBH": [
+                "saltsensitive",
+                "sequencing by hybridization",
+                "southern blot hybridization",
+                "subcortical band heterotopia"
+            ],
+            "TST": [
+                "tail skin temperature",
+                "total sleep time",
+                "transition state theory",
+                "triple stimulation technique",
+                "tuberculin skin testing"
+            ],
+            "CP": [
+                "c peptide",
+                "campylobacter pylori",
+                "campylobacter pyloridis",
+                "canal paresis",
+                "cancer procoagulant",
+                "capsular polysaccharide",
+                "carbamide peroxide",
+                "carbopol p",
+                "carboxypeptidase",
+                "cardioplegia",
+                "cardiopulmonary",
+                "categorical perception",
+                "cationic proteins",
+                "cellulose powder",
+                "center of pressure",
+                "centre of pressure",
+                "centrifugal pump",
+                "cerebellopontine",
+                "cerebral palsy",
+                "cerebral peduncle",
+                "chest pain",
+                "chloropicrin",
+                "chlorphentermine",
+                "chlorpropamide",
+                "cholestasis of pregnancy",
+                "chronic pain",
+                "chronic pancreatitis",
+                "chronic periodontitis",
+                "chronic phase",
+                "chronic progressive",
+                "chronic prostatitis",
+                "cicatricial pemphigoid",
+                "ciliary processes",
+                "classical",
+                "classical pathway",
+                "cleft palate",
+                "clobetasol propionate",
+                "clostridium perfringens",
+                "coat protein",
+                "coat protein gene",
+                "cold pressor",
+                "common peroneal",
+                "constrictive pericarditis",
+                "control patients",
+                "cor pulmonale",
+                "core particle",
+                "cortical plate",
+                "cricopharyngeal",
+                "cricopharyngeus",
+                "critical power",
+                "crude protein",
+                "cryopreserved",
+                "cyclophosphane",
+                "cysteine proteinase",
+                "polymer"
+            ],
+            "DSPC": [
+                "disaturated pc",
+                "disaturated phosphatidylcholine",
+                "phosphatidyl choline"
+            ],
+            "PI": [
+                "days postirradiation",
+                "hr postinoculation",
+                "hydrolysis of phosphoinositides",
+                "inferior pulvinar",
+                "inositol phospholipid",
+                "padua inventory",
+                "pain intensity",
+                "pancreatic insufficiency",
+                "pars intercerebralis",
+                "pars intermedia",
+                "peak intensity",
+                "performance improvement",
+                "peripheral iridectomy",
+                "persistently infected",
+                "phosphatidylinositide",
+                "phosphoinositol",
+                "phosphotyrosine interaction",
+                "plaque",
+                "plasma insulin",
+                "pneumatosis intestinalis",
+                "polyphosphoinositide",
+                "porcine insulin",
+                "positive ion",
+                "postinjection",
+                "primary isolates",
+                "principal investigator",
+                "proactive interference",
+                "proinsulin",
+                "proliferation indices",
+                "propidium iodide",
+                "protein i",
+                "pulmonary insufficiency",
+                "pulsatility indexes",
+                "pulse interval",
+                "putatively immune",
+                "weeks postinoculation",
+                "weeks postirradiation"
+            ],
+            "MD": [
+                "macula densa",
+                "maintenance dose",
+                "major depressive disorder",
+                "mareks disease",
+                "maternal deprivation",
+                "mean defect",
+                "mean deviation",
+                "meckels diverticulum",
+                "medial dorsal",
+                "medialis dorsalis",
+                "mediodorsal",
+                "mediodorsal nucleus of the thalamus",
+                "mediodorsal thalamic nucleus",
+                "mediodorsal thalamus",
+                "methyldopa",
+                "microdensitometry",
+                "microdialysis",
+                "mixed dementia",
+                "moderate disability",
+                "moderately differentiated",
+                "molecular dynamics simulations",
+                "monocular deprivation",
+                "monocularly deprived",
+                "motiondefined",
+                "movement disorders",
+                "patients with menieres disease",
+                "thalamic mediodorsal nucleus"
+            ],
+            "IT": [
+                "ca current",
+                "immune tolerance",
+                "inferior temporal",
+                "inferior temporal cortex",
+                "inferotemporal",
+                "inferotemporal cortex",
+                "information technology",
+                "information transfer",
+                "inspection time",
+                "intensive therapy",
+                "intermediate trophoblast",
+                "intratracheal instillation"
+            ],
+            "CAS": [
+                "analogue scale",
+                "analysis system",
+                "carotid angioplasty and stenting",
+                "carotid artery stenosis",
+                "carotid artery stenting",
+                "caspofungin",
+                "central anticholinergic syndrome",
+                "chrome azurol s",
+                "clinical activity score",
+                "contralateral acoustic stimulation",
+                "coronary artery spasm",
+                "coronary artery stenosis"
+            ],
+            "LAB": [
+                "lactic acid bacteria",
+                "lactic acid bacterium"
+            ],
+            "HS": [
+                "bedtime",
+                "haemorrhagic septicaemia",
+                "harmonic scalpel",
+                "headspace",
+                "healthy smokers",
+                "healthy subjects",
+                "heat stress",
+                "heat stroke",
+                "heatstable",
+                "hemorrhagic shock",
+                "hemorrhagic stroke",
+                "hemosorption",
+                "heparan sulphate",
+                "hepatosplenic",
+                "hereditary spherocytosis",
+                "heterogeneous stock",
+                "hidradenitis suppurativa",
+                "highsalt diet",
+                "highspin",
+                "hindlimb suspension",
+                "hopelessness scale",
+                "horizontal system",
+                "horse serum",
+                "hs",
+                "hunger sensation",
+                "hypertrophic scar",
+                "hyposensitization",
+                "hypothalamic stimulation"
+            ],
+            "Ox": [
+                "oxalate",
+                "oxandrolone",
+                "oxidized"
+            ],
+            "SMP": [
+                "bovine heart submitochondrial particles",
+                "skim milk powder",
+                "soluble microbial products",
+                "submucous plexus",
+                "sympathetically maintained pain"
+            ],
+            "AR": [
+                "access recirculation",
+                "acid resistance",
+                "acoustic reflex",
+                "acoustic rhinometry",
+                "acrosomereacted",
+                "active recovery",
+                "active renin",
+                "acute allograft rejection",
+                "acute rejection",
+                "adaptive response",
+                "adrenoceptor",
+                "airway reactivity",
+                "airway responsiveness",
+                "allergic rhinitis",
+                "amphiregulin",
+                "anaphylactoid reactions",
+                "androgen receptor gene",
+                "anhydroretinol",
+                "anterior resection",
+                "antigen retrieval",
+                "aortic regurgitation",
+                "apoptotic rate",
+                "applied relaxation",
+                "artificially reared",
+                "aspect ratio",
+                "atrophic rhinitis",
+                "attributable risk",
+                "augmented reality",
+                "autoregressive",
+                "autoregulation",
+                "autosomal recessive"
+            ],
+            "EGb": [
+                "extract of ginkgo biloba",
+                "extract of ginkgo biloba leaves"
+            ],
+            "SAS": [
+                "selfrating anxiety scale",
+                "sleep apnea syndrome",
+                "social adjustment scale",
+                "subaortic stenosis",
+                "subarachnoid space",
+                "surface anatomy scanning",
+                "surfaceactive substances",
+                "sympathoadrenal system"
+            ],
+            "AA": [
+                "active avoidance",
+                "acupuncture analgesia",
+                "acute appendicitis",
+                "adjuvant arthritic",
+                "adjuvant arthritis",
+                "adjuvantinduced arthritic",
+                "adrenal androgen",
+                "adrenal autoantibodies",
+                "afferent arteriolar",
+                "aggregative adherence",
+                "alcohol abuse",
+                "alcoholpreferring",
+                "allergic asthma",
+                "allyl alcohol",
+                "alopecia areata",
+                "ambient air",
+                "aminoacid",
+                "amyloid angiopathy",
+                "amyloid protein",
+                "androgen ablation",
+                "aplastic anaemia",
+                "aplastic anemia",
+                "arachidonate",
+                "arachidonic",
+                "arachidonic acid",
+                "aromatase activity",
+                "ascaris antigen",
+                "atomic absorption",
+                "atopic asthmatic",
+                "normal haemoglobin",
+                "rats with adjuvantinduced arthritis",
+                "secondary",
+                "secondary amyloidosis"
+            ],
+            "NAS": [
+                "nacetylserotonin",
+                "national academy of sciences",
+                "neonatal abstinence syndrome",
+                "normative aging study",
+                "nucleus accumbens septi"
+            ]
+        }
+    },
+    "test": {
+        "total_records": 500681,
+        "distinct_abbreviations": 5773,
+        "distinct_labels": 21979,
+        "distinct_abbreviation_label_pairs": 21979,
+        "invalid_locations": 0,
+        "empty_labels": 0,
+        "top_30_abbreviations": [
+            [
+                "CS",
+                2308
+            ],
+            [
+                "CP",
+                2000
+            ],
+            [
+                "CA",
+                1840
+            ],
+            [
+                "SA",
+                1730
+            ],
+            [
+                "PE",
+                1634
+            ],
+            [
+                "CR",
+                1557
+            ],
+            [
+                "CT",
+                1526
+            ],
+            [
+                "PA",
+                1474
+            ],
+            [
+                "ST",
+                1415
+            ],
+            [
+                "CM",
+                1392
+            ],
+            [
+                "PD",
+                1369
+            ],
+            [
+                "CE",
+                1353
+            ],
+            [
+                "AP",
+                1297
+            ],
+            [
+                "CC",
+                1295
+            ],
+            [
+                "PS",
+                1245
+            ],
+            [
+                "AR",
+                1206
+            ],
+            [
+                "SP",
+                1169
+            ],
+            [
+                "AC",
+                1149
+            ],
+            [
+                "PC",
+                1148
+            ],
+            [
+                "PI",
+                1134
+            ],
+            [
+                "EC",
+                1128
+            ],
+            [
+                "CD",
+                1123
+            ],
+            [
+                "LA",
+                1121
+            ],
+            [
+                "AA",
+                1121
+            ],
+            [
+                "IC",
+                1117
+            ],
+            [
+                "AS",
+                1116
+            ],
+            [
+                "SC",
+                1104
+            ],
+            [
+                "TA",
+                1065
+            ],
+            [
+                "MS",
+                1056
+            ],
+            [
+                "SD",
+                1050
+            ]
+        ],
+        "top_30_labels": [
+            [
+                "thiamine",
+                70
+            ],
+            [
+                "stratum pyramidale",
+                69
+            ],
+            [
+                "neurosecretory granules",
+                69
+            ],
+            [
+                "rabbit",
+                69
+            ],
+            [
+                "vena cava",
+                68
+            ],
+            [
+                "american joint committee",
+                68
+            ],
+            [
+                "sham feeding",
+                68
+            ],
+            [
+                "tumor necrosis",
+                68
+            ],
+            [
+                "flow mapping",
+                68
+            ],
+            [
+                "hormonal therapy",
+                67
+            ],
+            [
+                "ragweed",
+                67
+            ],
+            [
+                "acupuncture",
+                67
+            ],
+            [
+                "anxiety sensitivity",
+                67
+            ],
+            [
+                "cefotiam",
+                66
+            ],
+            [
+                "ulcer disease",
+                66
+            ],
+            [
+                "laparoscopic appendectomy",
+                66
+            ],
+            [
+                "anterior cervical discectomy",
+                66
+            ],
+            [
+                "oltipraz",
+                66
+            ],
+            [
+                "restriction enzyme",
+                65
+            ],
+            [
+                "luminal epithelial",
+                65
+            ],
+            [
+                "void volume",
+                65
+            ],
+            [
+                "pernicious anemia",
+                65
+            ],
+            [
+                "genioglossus",
+                65
+            ],
+            [
+                "juvenile periodontitis",
+                65
+            ],
+            [
+                "human diploid fibroblasts",
+                65
+            ],
+            [
+                "infectious bronchitis",
+                64
+            ],
+            [
+                "glycine betaine",
+                64
+            ],
+            [
+                "concentric",
+                64
+            ],
+            [
+                "normal children",
+                64
+            ],
+            [
+                "thiamine deficiency",
+                64
+            ]
+        ],
+        "ambiguous_abbreviation_count": 5242,
+        "ambiguous_abbreviation_examples": {
+            "ATT": [
+                "anterior tibial translation",
+                "antitubercular treatment",
+                "antituberculous therapy",
+                "tolerance test"
+            ],
+            "AFC": [
+                "alveolar fluid clearance",
+                "aminotrifluoromethyl coumarin",
+                "antral follicle count",
+                "nacetylsfarnesyllcysteine"
+            ],
+            "CB": [
+                "branch",
+                "calciumbinding proteins calbindin",
+                "carbon black",
+                "centroblastic",
+                "chlorobenzene",
+                "chronic bronchitis",
+                "clenbuterol",
+                "cocoa butter",
+                "cognitivebehavioral",
+                "conduction block",
+                "cord blood",
+                "core biopsy",
+                "covalent binding",
+                "cuprolinic blue",
+                "cutting balloon"
+            ],
+            "L1": [
+                "first language",
+                "first larval stage",
+                "firststage larvae",
+                "iron chelator deferiprone",
+                "line",
+                "major",
+                "native language"
+            ],
+            "NP": [
+                "alcohol nonpreferring",
+                "antihydroxynitrophenylacetyl",
+                "hapten hydroxynitrophenylacetyl",
+                "hydroxynitrophenyl acetyl",
+                "hydroxynitrophenylacetyl",
+                "influenza virus nucleoprotein",
+                "metabolite norpropoxyphene",
+                "nasal polyposis",
+                "nasopharyngeal",
+                "nasopharynx",
+                "neck pressure",
+                "necrotizing pancreatitis",
+                "negative priming",
+                "neuritic plaque",
+                "neuropathic pain",
+                "neurophysin",
+                "neuropsychiatric",
+                "neuropsychological",
+                "normal plasma",
+                "normal pregnancy",
+                "normal pregnant",
+                "normal pregnant women",
+                "normal prostate",
+                "nosocomial pneumonia",
+                "noun phrase",
+                "nucleoproteins",
+                "nucleoside phosphorylase",
+                "nucleus pulposus",
+                "pnonylphenol"
+            ],
+            "NRBCs": [
+                "nucleated erythrocytes",
+                "nucleated red blood cells"
+            ],
+            "SI": [
+                "first somatosensory area",
+                "sacroiliac",
+                "sacroiliitis",
+                "selfincompatibility",
+                "selfincompatible",
+                "sensory integration",
+                "sequential injection",
+                "serum iron",
+                "silent ischemia",
+                "simulated ischemia",
+                "situs inversus",
+                "small intestinal",
+                "social interaction",
+                "social isolation",
+                "special intervention",
+                "specific insulin",
+                "spectroscopic imaging",
+                "spinal cord isolation",
+                "splenic irradiation",
+                "sputum induction",
+                "stimulation indices",
+                "stoichiometry of inhibition",
+                "stress incontinence",
+                "substantia innominata",
+                "sucraseisomaltase",
+                "suicidal ideation",
+                "syncytiainducing"
+            ],
+            "AP": [
+                "abasic",
+                "absolute pitch",
+                "absolute power",
+                "accelerated phase",
+                "accumulation of caminopyrine",
+                "actinic prurigo",
+                "activation peptide",
+                "acupuncture",
+                "acute pancreatitis",
+                "acute pneumonia",
+                "adaptor protein",
+                "adductor pollicis",
+                "adult periodontitis",
+                "aerosolized pentamidine",
+                "alpha antiplasmin",
+                "alternative pathway",
+                "alveolar permeability",
+                "ammonium perchlorate",
+                "amyloid p",
+                "anaphylactoid purpura",
+                "angina pectoris",
+                "annular pancreas",
+                "anterior pagoda",
+                "anterior to posterior",
+                "anteriorposterior",
+                "antigen presentation",
+                "antiplasmin",
+                "antipsychotic",
+                "antipyrine",
+                "apatite",
+                "apomorphine",
+                "apurinic",
+                "area postrema",
+                "artificial perilymph",
+                "ascorbyl palmitate",
+                "asthmatic patients",
+                "autologous plasma",
+                "available p",
+                "available phosphorus",
+                "average power"
+            ],
+            "RC": [
+                "fetal rat calvaria",
+                "radical cystectomy",
+                "rapid cycling",
+                "reaction centre",
+                "recombinant congenic",
+                "rectal cancer",
+                "referred care",
+                "regenerated cellulose",
+                "reliable change",
+                "replication complex",
+                "respiratory chain",
+                "resting zone",
+                "rib cage",
+                "rotator cuff"
+            ],
+            "VLM": [
+                "ventrolateral medulla oblongata",
+                "visceral larva migrans"
+            ],
+            "JH": [
+                "h secretion",
+                "juvenile hemochromatosis"
+            ],
+            "NBT": [
+                "nitro blue tetrazolium",
+                "nitroblue tetrazolium dye",
+                "nitroblue tetrazolium test",
+                "nitrotetrazolium blue",
+                "normal brain tissue",
+                "reduction test"
+            ],
+            "MZ": [
+                "identical",
+                "marginal zone",
+                "monozygotic",
+                "monozygotic twins",
+                "monozygous"
+            ],
+            "CHD": [
+                "canine hip dysplasia",
+                "chronic haemodialysis",
+                "chronic hemodialysis",
+                "common hepatic duct",
+                "congenital heart diseases",
+                "conventional hemodialysis",
+                "cyclohexanedione"
+            ],
+            "DMPA": [
+                "depoprovera",
+                "depot medroxyprogesterone acetate",
+                "dimyristoylphosphatidic acid"
+            ],
+            "PTB": [
+                "phosphotyrosinebinding domain",
+                "preterm birth",
+                "pulmonary tb"
+            ],
+            "OPG": [
+                "oculoplethysmography",
+                "osteoprotegerin"
+            ],
+            "SLS": [
+                "segmentlongspacing",
+                "selective laser sintering",
+                "sodium lauryl sulfate",
+                "sodium lauryl sulphate",
+                "static light scattering",
+                "streptolysin s"
+            ],
+            "MDP": [
+                "dihydrogen phosphate",
+                "major duodenal papilla",
+                "manicdepressive psychosis",
+                "maximum diastolic potential",
+                "muramyldipeptide"
+            ],
+            "PP": [
+                "pacesetter potentials",
+                "pairedpulse",
+                "pancreatic polypeptide",
+                "parkinsonian patients",
+                "particulate p",
+                "particulate phosphorus",
+                "peak power",
+                "pentose phosphate",
+                "percent positivity",
+                "perforant path",
+                "perforant pathway",
+                "peripeduncular nucleus",
+                "periportal",
+                "plasma perfusion",
+                "pleural plaques",
+                "pneumoperitoneum",
+                "polypropylene",
+                "posterior pituitary",
+                "posterior pretectal nucleus",
+                "postpartum",
+                "postprandial",
+                "precautionary principle",
+                "precocious pubarche",
+                "premature pubarche",
+                "preparatory period",
+                "prepubertal periodontitis",
+                "primary progressive",
+                "prone position",
+                "proteose peptone",
+                "protoporphyrin",
+                "pulsatile perfusion",
+                "pulse",
+                "pulse pressure",
+                "pulsus paradoxus"
+            ],
+            "HBcAb": [
+                "hepatitis b core antibody",
+                "hepatitis b core antigen"
+            ],
+            "ALD": [
+                "adrenoleucodystrophy",
+                "adrenoleukodystrophy",
+                "alcoholic liver disease",
+                "aldolase",
+                "anterior latissimus dorsi",
+                "anterior latissimus dorsi muscle",
+                "atomic layer deposition"
+            ],
+            "MVA": [
+                "mevalonate",
+                "mevalonic acid",
+                "mitral valve area",
+                "modified vaccinia ankara",
+                "modified vaccinia virus ankara",
+                "multivariate analysis"
+            ],
+            "HD": [
+                "enoylcoa hydratasehydroxyacylcoa dehydrogenase",
+                "haemodialysed",
+                "haemodialysis patients",
+                "hand dermatitis",
+                "hanganutziudeicher",
+                "healthy donors",
+                "heavy distillate",
+                "heavy drinkers",
+                "helperdependent",
+                "hemodialysed",
+                "hemodialyses",
+                "hemodialysis patients",
+                "hemodialysis treatment",
+                "hemodialyzed",
+                "hemodilution",
+                "high density",
+                "hip dysplasia",
+                "hodgkins",
+                "hodgkins lymphoma",
+                "homeodomain",
+                "homozygous deletion",
+                "hormonedependent",
+                "house dust",
+                "huntingtons",
+                "huntingtons disease",
+                "hypoxic depolarization",
+                "patients on chronic haemodialysis"
+            ],
+            "NHC": [
+                "nheterocyclic carbene",
+                "nonhistone chromosomal"
+            ],
+            "[Ca(2+)](i)": [
+                "intracellular calcium levels",
+                "intracellular free ca concentration"
+            ],
+            "ICL": [
+                "idiopathic cd lymphocytopenia",
+                "implantable contact lens",
+                "innermost chorionic layer",
+                "isocitrate lyase"
+            ],
+            "MDA-LDL": [
+                "lowdensity lipoprotein",
+                "malondialdehydemodified ldl"
+            ],
+            "PB": [
+                "barometric pressure",
+                "parabrachial",
+                "particle beam",
+                "paucibacillary",
+                "pencil beam",
+                "pentobarbital sodium",
+                "pentobarbitone",
+                "peribrachial",
+                "periodic breathing",
+                "peroneus brevis",
+                "phenobarbital sodium",
+                "phenobarbitone",
+                "phosphate buffer",
+                "poissonboltzmann",
+                "polar body",
+                "polybrene",
+                "postburn",
+                "primed burst",
+                "probenecid",
+                "prostate brachytherapy",
+                "protein breakdown",
+                "prussian blue",
+                "pulmonary blastoma",
+                "rat probasin",
+                "sodium phenylbutyrate"
+            ],
+            "IBMX": [
+                "isobutyl methyl xanthine",
+                "isobutyl methylxanthine",
+                "isobutyllmethylxanthine",
+                "phosphodiesterase inhibitor isobutylmethylxanthine"
+            ],
+            "NTR": [
+                "escherichia coli nitroreductase",
+                "nadpthioredoxin reductase",
+                "neurotensin receptor"
+            ],
+            "IL": [
+                "independent living",
+                "infralimbic",
+                "insertion loss",
+                "intermediate lobe",
+                "intralipid",
+                "intraluminal",
+                "ionic liquid"
+            ],
+            "PIE": [
+                "positive inotropic effect",
+                "pulmonary infiltration with eosinophilia",
+                "pulmonary interstitial emphysema"
+            ],
+            "DC": [
+                "degree of conversion",
+                "dichorionic",
+                "direct compression",
+                "distensibility",
+                "distensibility coefficient",
+                "dorsal cortex",
+                "dupuytrens contracture",
+                "dynamic compression"
+            ],
+            "GH": [
+                "genetic haemochromatosis",
+                "genetic hemochromatosis",
+                "geniohyoid",
+                "genital herpes",
+                "gestational hypertension",
+                "gingival hyperplasia",
+                "gland of harder",
+                "glenohumeral",
+                "glycoside hydrolase",
+                "new zealand genetically hypertensive"
+            ],
+            "TL": [
+                "tail length",
+                "temporal lobectomy",
+                "thermoluminescence",
+                "thermoluminescent",
+                "thoracolumbar",
+                "thyroid lymphoma",
+                "tomato lectin",
+                "tonsillar lymphocytes",
+                "total laryngectomy",
+                "total length",
+                "tracheal ligation",
+                "transfer latency",
+                "tubal ligation"
+            ],
+            "SM": [
+                "margin",
+                "memory",
+                "salmeterol",
+                "salvia miltiorrhiza",
+                "scala media",
+                "selfmonitoring",
+                "semimembranosus",
+                "serum somatomedin",
+                "skim milk",
+                "slow myosin",
+                "standard model",
+                "steatocystoma multiplex",
+                "sternomastoid",
+                "streptomycin sulfate",
+                "stress management",
+                "submandibular",
+                "submucosal",
+                "syringomyelia",
+                "systemic mastocytosis"
+            ],
+            "ESM": [
+                "ethosuximide",
+                "experience sampling method"
+            ],
+            "WFS": [
+                "wolfram syndrome",
+                "world fertility survey"
+            ],
+            "Thy": [
+                "hypothalamic",
+                "hypothalamic temperature"
+            ],
+            "AB": [
+                "ablebodied",
+                "acute bronchitis",
+                "alcian blue",
+                "amobarbital",
+                "anterior burster",
+                "aortic banding",
+                "apicaltobasolateral",
+                "attentional blink",
+                "autogenous bone",
+                "autologous blood",
+                "autonomic blockade"
+            ],
+            "PGs": [
+                "polygalacturonases",
+                "prothoracic glands"
+            ],
+            "ts": [
+                "dna synthesis time",
+                "patients with turners syndrome",
+                "temperature sensitivity",
+                "thermosensitive",
+                "thyroid scintigraphy",
+                "tokishakuyakusan",
+                "triceps surae",
+                "trichinella spiralis"
+            ],
+            "Vmax": [
+                "expiratory flow rates",
+                "maximal activity",
+                "maximal expiratory flow",
+                "maximal rate",
+                "maximal rate of depolarization",
+                "maximal rate of transport",
+                "maximal transport capacity",
+                "maximal uptake rate",
+                "maximal velocity of uptake",
+                "maximum expiratory flow",
+                "maximum rate of depolarization",
+                "maximum rate of metabolism",
+                "maximum rate of rise",
+                "maximum rate of uptake",
+                "maximum uptake rate",
+                "maximum velocity of shortening",
+                "upstroke velocity of the action potential"
+            ],
+            "NDF": [
+                "neu differentiation factor",
+                "neutral detergent fiber"
+            ],
+            "GAF": [
+                "activation factor",
+                "global assessment of function",
+                "global assessment of functioning",
+                "global assessment of functioning scale"
+            ],
+            "MAT": [
+                "mean absorption time",
+                "methionine adenosyltransferase",
+                "microscopic agglutination test",
+                "multifocal atrial tachycardia"
+            ],
+            "PCI": [
+                "partial coherence interferometry",
+                "peritoneal cancer index",
+                "phenomenology of consciousness inventory",
+                "photochemical internalisation",
+                "photochemical internalization",
+                "physiological cost index",
+                "pneumatosis cystoides intestinalis",
+                "positive chemical ionization",
+                "potato carboxypeptidase inhibitor",
+                "prophylactic cranial irradiation",
+                "protein c inhibitor"
+            ],
+            "DP": [
+                "degree of polymerisation",
+                "delayed puberty",
+                "delusional parasitosis",
+                "dermal papilla",
+                "desmoplakin",
+                "directed percolation",
+                "directional preponderance",
+                "disopyramide",
+                "disopyramide phosphate",
+                "distal pancreatectomy",
+                "distortion product",
+                "dorsal prostate",
+                "double positive",
+                "double potential",
+                "double product",
+                "dynamic programming",
+                "pattern"
+            ],
+            "MSBP": [
+                "mean systemic blood pressure",
+                "munchausen syndrome by proxy"
+            ]
+        }
+    }
+}

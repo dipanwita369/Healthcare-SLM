@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "mode": "base",
+  "adapter_used": false,
+  "dataset": "Indian clinical abbreviation test set",
+  "examples_evaluated": 100,
+  "strict_correct": 2,
+  "normalized_correct": 14,
+  "strict_accuracy_percent": 2.0,
+  "normalized_accuracy_percent": 14.0,
+  "generation_time_seconds": 5.52,
+  "examples_per_second": 18.132,
+  "peak_allocated_gpu_memory_gb": 0.469,
+  "gpu": "Tesla T4",
+  "quantization": "4-bit NF4",
+  "compute_dtype": "float16",
+  "clinical_validation_status": "Provisional: test cases pending clinical review.",
+  "category_results": {
+    "Clinical/discharge summary": {
+      "examples": 50,
+      "strict_accuracy_percent": 4.0,
+      "normalized_accuracy_percent": 28.0
+    },
+    "Discharge summary": {
+      "examples": 9,
+      "strict_accuracy_percent": 0.0,
+      "normalized_accuracy_percent": 0.0
+    },
+    "Medication prescription": {
+      "examples": 39,
+      "strict_accuracy_percent": 0.0,
+      "normalized_accuracy_percent": 0.0
+    },
+    "Ophthalmic instructions": {
+      "examples": 2,
+      "strict_accuracy_percent": 0.0,
+      "normalized_accuracy_percent": 0.0
+    }
+  }
+}

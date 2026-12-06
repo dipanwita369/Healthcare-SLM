@@ -1,0 +1,44 @@
+{
+  "evaluation": "Task 1 MeDAL model comparison",
+  "dataset": "MeDAL grouped test split",
+  "sample_size": 100,
+  "normalization": "Lowercase and strip whitespace",
+  "hardware": "Google Colab Tesla T4",
+  "quantization": "4-bit NF4",
+  "results": [
+    {
+      "Model": "Qwen2.5-0.5B Base",
+      "Role": "Base model",
+      "Examples": 100,
+      "Accuracy (%)": 1.0,
+      "Time (seconds)": 21.995927472000176,
+      "Examples/sec": 4.546296132649805,
+      "Peak GPU memory (GB)": 0.4677009582519531
+    },
+    {
+      "Model": "Qwen2.5-0.5B Fine-tuned",
+      "Role": "Proposed final model",
+      "Examples": 100,
+      "Accuracy (%)": 19.0,
+      "Time (seconds)": 18.21084476199985,
+      "Examples/sec": 5.491233454950299,
+      "Peak GPU memory (GB)": 0.5176582336425781
+    },
+    {
+      "Model": "Qwen2.5-7B-Instruct",
+      "Role": "Large-model baseline",
+      "Examples": 100,
+      "Accuracy (%)": 31.0,
+      "Time (seconds)": 66.44,
+      "Examples/sec": 1.505,
+      "Peak GPU memory (GB)": 5.348
+    }
+  ],
+  "observations": [
+    "The fine-tuned 0.5B model improves accuracy over its base model.",
+    "The 7B model achieves the highest accuracy among these three models.",
+    "The 7B model uses more GPU memory and has lower throughput.",
+    "Results are based on only 100 examples and are not full-test-set results.",
+    "The simple frequency baseline was evaluated separately on the full grouped test split."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "evaluation_type": "Manual error analysis",
+  "dataset": "Synthetic discharge instruction test set",
+  "total_examples": 20,
+  "english": {
+    "consistency_failures": 2,
+    "consistency_successes": 18,
+    "examples_with_omissions": 17,
+    "total_omitted_facts": 52
+  },
+  "bengali": {
+    "consistency_failures": 13,
+    "consistency_successes": 7,
+    "examples_with_omissions": 17,
+    "total_omitted_facts": 48
+  },
+  "limitations": [
+    "Only 20 synthetic examples were evaluated.",
+    "Annotations are preliminary and not clinician-validated.",
+    "Bengali output requires human language review.",
+    "Prompt echoes and abstentions are not successful rewrites."
+  ]
+}

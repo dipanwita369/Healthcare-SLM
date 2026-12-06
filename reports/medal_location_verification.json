@@ -1,0 +1,131 @@
+{
+  "train": {
+    "total_records": 3000000,
+    "valid_location_indices": 3000000,
+    "invalid_location_indices": 0,
+    "valid_percentage": 100.0,
+    "examples": [
+      {
+        "abstract_id": 14145090,
+        "location": 63,
+        "abbreviation": "TAC",
+        "label": "transverse aortic constriction",
+        "context": "fibrosis from pressure overload by blocking tgf\u00ce\u00b2 signaling SDRs underwent TAC tac or a sham operation T3 one month rats received"
+      },
+      {
+        "abstract_id": 1900667,
+        "location": 85,
+        "abbreviation": "HD",
+        "label": "hodgkins lymphoma",
+        "context": "ks and undifferentiated b lymphoma as well as in arc HD statistically significant worsening of the immunologic situation is evident as"
+      },
+      {
+        "abstract_id": 8625554,
+        "location": 90,
+        "abbreviation": "MSSA",
+        "label": "methicillinsusceptible s aureus",
+        "context": "these mice were undertaken with eight s aureus isolates two MSSA strains three hospitalacquired mrsa strains and three CA mrsa strains"
+      },
+      {
+        "abstract_id": 8157202,
+        "location": 26,
+        "abbreviation": "PTHrP",
+        "label": "parathyroid hormonerelated protein",
+        "context": "based on cellmolecular mechanisms of physiologic lung OD stretch coordinates PTHrP pthrp signaling between the ATII cell and the mesoderm to"
+      },
+      {
+        "abstract_id": 6784974,
+        "location": 157,
+        "abbreviation": "LPO",
+        "label": "lipoperoxidation",
+        "context": "some of them oxidative in nature giving rise to T3 LPO endproducts which could participate with AGEs in the generation of"
+      }
+    ]
+  },
+  "valid": {
+    "total_records": 1000000,
+    "valid_location_indices": 1000000,
+    "invalid_location_indices": 0,
+    "valid_percentage": 100.0,
+    "examples": [
+      {
+        "abstract_id": 5017844,
+        "location": 25,
+        "abbreviation": "TCA",
+        "label": "transluminal coronary angioplasty",
+        "context": "the occluded coronary artery also can be reopened by percutaneous TCA ptca this study was performed to compare electrocardiographic changes during"
+      },
+      {
+        "abstract_id": 8923525,
+        "location": 14,
+        "abbreviation": "CRC",
+        "label": "colorectal adenocarcinoma",
+        "context": "regarding cdx expression in rectal carcinoma the ckck immunoprofile of CRC has been described in studies which have mostly lumped Tc"
+      },
+      {
+        "abstract_id": 4675370,
+        "location": 109,
+        "abbreviation": "NFP",
+        "label": "notforprofit",
+        "context": "employs the required number of persons interim interpretive rules include NFP organizations in this definition and the final rules are not"
+      },
+      {
+        "abstract_id": 1402383,
+        "location": 10,
+        "abbreviation": "HIV-1",
+        "label": "human immunodeficiency virus type",
+        "context": "we have tested the functional compatibility between rev protein of HIV-1 i hivi and rex protein of human tcell elationship between"
+      },
+      {
+        "abstract_id": 8577593,
+        "location": 15,
+        "abbreviation": "ECMO",
+        "label": "extracorporeal membrane oxygenation",
+        "context": "an monthold infant who was referred for mechanical circulatory support ECMO aortogram was compatible with the diagnosis of anomalous origin of"
+      }
+    ]
+  },
+  "test": {
+    "total_records": 1000000,
+    "valid_location_indices": 1000000,
+    "invalid_location_indices": 0,
+    "valid_percentage": 100.0,
+    "examples": [
+      {
+        "abstract_id": 2069316,
+        "location": 89,
+        "abbreviation": "FRC",
+        "label": "functional residual capacity",
+        "context": "a in group b and in group c trapping volume FRC by plethysmography and by helium rebreathing technique was l in"
+      },
+      {
+        "abstract_id": 6967959,
+        "location": 34,
+        "abbreviation": "PG",
+        "label": "pyogenic granuloma",
+        "context": "in the oral cavity here we report a case of PG arising from the GM an yearold man was admitted to"
+      },
+      {
+        "abstract_id": 3492721,
+        "location": 97,
+        "abbreviation": "PE",
+        "label": "phosphorylethanolamine",
+        "context": "responsible for l epitope specificity is the presence of a PE substituent at o of the penultimate heptopyranosyl residue of its"
+      },
+      {
+        "abstract_id": 8388738,
+        "location": 47,
+        "abbreviation": "SE",
+        "label": "stress echocardiography",
+        "context": "to assess the relative prognostic value of dobutamine versus dipyridamole SE for the prediction of allcause death in patients with idiopathic"
+      },
+      {
+        "abstract_id": 6234238,
+        "location": 57,
+        "abbreviation": "SMR",
+        "label": "severe mental retardation",
+        "context": "unknown but can be associated with autism breath holding and SMR bilious vomiting transient visual agnosia severe articulatory apraxia motor dyspraxia"
+      }
+    ]
+  }
+}

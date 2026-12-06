@@ -1,0 +1,12 @@
+{
+    "unique_ids": {
+        "train": 2531051,
+        "valid": 940534,
+        "test": 940256
+    },
+    "cross_split_overlap": {
+        "train_valid": 255342,
+        "train_test": 255447,
+        "valid_test": 102301
+    }
+}
