@@ -51,7 +51,7 @@ Healthcare-SLM
             +-- Qwen2.5-0.5B
             +-- QLoRA fine-tuning
             +-- Readability and safety evaluation
-
+```
 ## 4. Datasets
 
 ### Task 1 – MeDAL
